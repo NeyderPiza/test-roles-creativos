@@ -5,58 +5,7 @@ Aplicación web para identificar el rol creativo predominante de cada persona (C
 ## Credenciales de Administrador
 - **Contraseña:** `admin2025`
 
-## 🚀 Guía paso a paso para desplegar en Vercel
 
-### PASO 1 – Crea la carpeta del proyecto
-1. Abre el Explorador de archivos
-2. Ve a `Documentos`
-3. Crea una carpeta llamada `test-roles-creativos`
-4. Copia todos los archivos de este proyecto dentro de esa carpeta
-
-### PASO 2 – Instala Node.js (si no lo tienes)
-1. Ve a [nodejs.org](https://nodejs.org)
-2. Descarga la versión **LTS** (la recomendada)
-3. Instálala con las opciones predeterminadas
-4. Verifica abriendo una terminal y escribiendo: `node --version`
-
-### PASO 3 – Instala las dependencias
-1. Abre una terminal / símbolo del sistema
-2. Navega a la carpeta del proyecto:
-   ```
-   cd Documents\test-roles-creativos
-   ```
-   (En Mac: `cd Documents/test-roles-creativos`)
-3. Ejecuta:
-   ```
-   npm install
-   ```
-4. Espera a que termine (puede tardar 1-2 minutos)
-
-### PASO 4 – Prueba en local
-1. En la misma terminal, ejecuta:
-   ```
-   npm run dev
-   ```
-2. Abre tu navegador y ve a: `http://localhost:3000`
-3. Deberías ver la página del test funcionando ✅
-
-### PASO 5 – Crea cuenta en GitHub (si no tienes)
-1. Ve a [github.com](https://github.com)
-2. Crea una cuenta gratuita
-3. Crea un nuevo repositorio llamado `test-roles-creativos`
-4. Marca como **Público**
-
-### PASO 6 – Sube el proyecto a GitHub
-1. En la terminal (en la carpeta del proyecto), ejecuta:
-   ```
-   git init
-   git add .
-   git commit -m "primera version"
-   git branch -M main
-   git remote add origin https://github.com/TU_USUARIO/test-roles-creativos.git
-   git push -u origin main
-   ```
-   (Reemplaza `TU_USUARIO` con tu nombre de usuario de GitHub)
 
 ### PASO 7 – Despliega en Vercel
 1. Ve a [vercel.com](https://vercel.com)
