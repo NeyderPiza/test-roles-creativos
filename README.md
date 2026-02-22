@@ -5,15 +5,6 @@ Aplicación web para identificar el rol creativo predominante de cada persona (C
 ## Credenciales de Administrador
 - **Contraseña:** `admin2025`
 
-### PASO 7 – Despliega en Vercel
-
-2. Crea una cuenta gratuita (puedes usar "Continuar con GitHub")
-3. Haz clic en **"New Project"** (Nuevo Proyecto)
-4. Selecciona tu repositorio `test-roles-creativos`
-5. Haz clic en **"Deploy"**
-6. Espera ~2 minutos
-7. ¡Listo! Vercel te dará una URL como: `https://test-roles-creativos.vercel.app`
-
 ## 📁 Estructura del proyecto
 ```
 test-roles-creativos/
